@@ -1,0 +1,31 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+textarea.form-control {
+    background-color: #1e1e1e;
+    color: #fff;
+    border: 1px solid #333;
+    resize: vertical;
+}
+
+select.form-select {
+    background-color: #1e1e1e;
+    color: #fff;
+    border: 1px solid #333;
+}
+
+.btn-primary {
+    background-color: #0abade;
+    border-color: #0abade;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #08a0c0;
+    border-color: #08a0c0;
+}
